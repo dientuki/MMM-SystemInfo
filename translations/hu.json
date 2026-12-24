@@ -1,0 +1,11 @@
+{
+    "CPU_USAGE_PERCENT": "Processzor",
+    "RAM_USAGE_PERCENT": "Memória",
+    "DISK_USAGE_PERCENT": "Lemez",
+    "TEMPERATURE": "Hőmérséklet",
+    "INTERNET": "Internet",
+    "NETWORK": "Hálózat",
+    "PASSWORD": "Jelszó",
+    "AUTHENTICATION": "Hitelesítés",
+    "VOLUME": "Hangerő"
+}
