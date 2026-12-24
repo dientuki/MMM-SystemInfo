@@ -42,7 +42,9 @@ Module.register("MMM-SystemInfo", {
         return {
           en: "translations/en.json",
           fr: "translations/fr.json",
-          es: "translations/es.json"
+          es: "translations/es.json",
+          hu: "translations/hu.json",
+          ro: "translations/ro.json"
         };
       },
 
